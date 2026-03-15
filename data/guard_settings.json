@@ -1,0 +1,12 @@
+{
+  "1476928718093025390": {
+    "antiNuke": true,
+    "antiRaid": true,
+    "antiSpam": true,
+    "antiBotAdd": false,
+    "massActionThreshold": 5,
+    "massActionWindow": 10000,
+    "raidWindow": 30000,
+    "raidThreshold": 10
+  }
+}
